@@ -8,8 +8,8 @@
     "dev": "node src/server.js",
     "format": "prettier . --write",
     "check": "prettier . --check",
-    "lint:check":"eslint .",
-     "lint:fix":"eslint . --fix",
+    "lint:check": "eslint .",
+    "lint:fix": "eslint . --fix",
     "prepare": "husky"
   },
   "keywords": [],
@@ -22,8 +22,12 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "prettier": "3.10.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0"
+  },
+  "lint-staged":{
+    "*.ts":["npm run format:fix","npm run lint:fix"]
   }
 }
