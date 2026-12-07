@@ -13,6 +13,10 @@ export default tseslint.config(
     languageOptions: {
       globals: globals.node,
     },
+    rules:{
+        'dot-notation':'error'
+    }
   },
   ...tseslint.configs.recommended,
+  
 );
