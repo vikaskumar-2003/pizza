@@ -1,12 +1,3 @@
-function welcomes(name: string) {
-  console.log("name", name);
+import { Config } from "./config/index.js";
 
- const user={
-    name:"vikas"
- }
- const fname=user['name']
-
-
-}
-
-welcomes("run");
+console.log(Config.PORT);
