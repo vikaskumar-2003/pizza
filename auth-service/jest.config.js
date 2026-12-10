@@ -1,8 +1,12 @@
+ 
+
+ 
 
 export default {
     preset: "ts-jest/presets/default-esm",
     testEnvironment: "node",
     extensionsToTreatAsEsm: [".ts"],
+    verbose:true,
 
     transform: {
         "^.+\\.tsx?$": [
@@ -20,5 +24,6 @@ export default {
 
     moduleNameMapper: {
         "^(\\.{1,2}/.*)\\.js$": "$1"
-    }
+    },
+    
 };
